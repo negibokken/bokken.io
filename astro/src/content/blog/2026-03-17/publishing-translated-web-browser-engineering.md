@@ -1,5 +1,5 @@
 ---
-title: "Web Browser Engineerginの翻訳本「Webブラウザエンジニアリング」を出版しました"
+title: "Web Browser Engineeringの翻訳本「Webブラウザエンジニアリング」を出版しました"
 description: "2026年3月17日に、Web Browser Engineeringの翻訳本「Webブラウザエンジニアリング」を出版しました。"
 pubDate: 2026-03-17
 tags: ["Web", "Browser"]
